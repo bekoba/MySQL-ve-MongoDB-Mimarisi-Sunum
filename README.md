@@ -1,5 +1,3 @@
-# MySQL ve MongoDB Mimarileri - Çoktan Seçmeli Test
-
 **1. MySQL'de InnoDB depolama motoru kullanılırken, sistem çökmesi durumunda onaylanmış işlemlerin veri kaybına uğramadan kurtarılmasını sağlayan mekanizma aşağıdakilerden hangisidir?**
 - A) Tablo düzeyinde kilitleme (Table-level locking)
 - B) Redo log kaydı ile dayanıklılığın garanti edilmesi
@@ -73,6 +71,3 @@
 8. **B**
 9. **C**
 10. **A**
-11. **B**
-12. **C**
-13. **A**
